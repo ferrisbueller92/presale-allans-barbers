@@ -1,0 +1,47 @@
+/* ALLAN'S BARBERS — design tokens. Bold, confident, heritage craft.
+   Palette: oxblood / deep burgundy + bone. Classic barbershop authority.
+   Distinct from prior builds (IPOH=charcoal/brass, Swimaster=aqua, etc.). */
+:root{
+  /* palette — oxblood & bone */
+  --oxblood:    #280B0F;   /* near-black ground */
+  --oxblood-2:  #381218;   /* section dark alt */
+  --oxblood-3:  #4A1A22;   /* card surface */
+  --bone:       #F5EDDA;   /* warm bone — light sections */
+  --bone-2:     #EDE0C8;   /* slightly deeper bone */
+  --paper:      #FFFFFF;
+  --crimson:    #8B1E2A;   /* oxblood red — signature accent */
+  --crimson-lt: #B8303E;   /* brighter crimson highlight */
+  --ivory:      #F0E6D0;   /* warm text on dark */
+  --ivory-soft: #9A8878;   /* muted text on dark */
+  --ink:        #1A0D10;   /* body text on light */
+  --ink-soft:   #6A5552;   /* muted text on light */
+  --line:       rgba(255,255,255,.07);
+  --line-light: rgba(26,13,16,.10);
+  --line-soft:  rgba(26,13,16,.06);
+
+  /* type — bold slab + clean body */
+  --f-display: "Playfair Display", "Georgia", Times, serif;
+  --f-body:    "Inter", "Helvetica Neue", Arial, sans-serif;
+  --t-hero:  clamp(3.8rem, 9vw, 7.5rem);
+  --t-h2:    clamp(2.2rem, 4.5vw, 3.8rem);
+  --t-h3:    clamp(1.2rem, 2vw, 1.6rem);
+  --t-mega:  clamp(2.8rem, 6vw, 5.5rem);
+  --t-body:  1.06rem;
+  --t-kicker:.70rem;
+
+  /* spacing */
+  --s-2:.5rem; --s-3:.85rem; --s-4:1.4rem; --s-5:2.2rem; --s-6:3.4rem; --s-7:clamp(4rem,9vw,7.5rem);
+  --maxw:1180px;
+
+  /* radii — sharper, more classic */
+  --r-sm:3px; --r-md:6px; --r-lg:12px; --r-pill:999px;
+
+  /* shadows */
+  --shadow-soft: 0 22px 60px -28px rgba(0,0,0,.7);
+  --shadow-card: 0 10px 30px -18px rgba(0,0,0,.5);
+
+  /* motion */
+  --dur:.5s;
+  --ease: cubic-bezier(.22,1,.36,1);
+  --ease-out: cubic-bezier(.16,1,.3,1);
+}
